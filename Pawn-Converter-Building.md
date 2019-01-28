@@ -4,12 +4,12 @@ The Pawn Converter component allows you to have a building which converts pawns 
 ***
 
 First thing you need is to set the building class using the following line in the buildings Def.
-> 	<thingClass>O21Toolbox.Converter.Building_Converter</thingClass><
+	<thingClass>O21Toolbox.Converter.Building_Converter</thingClass><
 
 ***
 
 Now you need to add the comp to the building, starting with this:
->	<li Class="O21Toolbox.Converter.CompProperties_Converter">
+	<li Class="O21Toolbox.Converter.CompProperties_Converter">
 		<compClass>O21Toolbox.Converter.Comp_Converter</compClass>
 		<!-- Must be defName of race. Supports multiple inputs. Not Required, leave empty to accept any race. -->
 		<inputDefs>
@@ -52,4 +52,4 @@ Now you need to add the comp to the building, starting with this:
 		<redLight>(252, 187, 113, 0)</redLight>
 		<!-- Time in ticks the conversion takes. 60000 = 1 day. Defaults to 1000. Not Required. -->
 		<cookingTime>6000</cookingTime>
-	</li><
+	</li>
