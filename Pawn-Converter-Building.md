@@ -69,9 +69,9 @@ More cosmetic changes you can make which are relatively self explanatory:
 		<forcedHairColor>True</forcedHairColor>
 		<forcedHairColorInt>(10, 200, 100, 0)</forcedHairColorInt>
 ```
-So not so self explanatory, but forcedSkinColor and forcedHairColor can either be False (remains the same), True (uses the matching ColorInt to change it) or you can ignore the set colour and have it choose randomly. forcedHair is of course just the def of a hair type you want to change it to.
+So not so self explanatory, but forcedSkinColor and forcedHairColor can either be False (remains the same), True (uses the matching ColorInt to change it) or you can ignore the set colour and have it choose randomly by putting RANDOM_SKINCOLOR or RANDOM_HAIRCOLOR. forcedHair is of course just the def of a hair type you want to change it to.
 
-As an extra note, you can have forcedBody, forcedHead and forcedHair choose randomly, in place of the def, you should put RANDOM_BODY, RANDOM_HEAD, or RANDOM_HAIR respectively. If the component detects any of these it'll randomly choose instead.
+As an extra note, you can also have forcedBody, forcedHead and forcedHair choose randomly, in place of the def, you should put RANDOM_BODY, RANDOM_HEAD, or RANDOM_HAIR respectively. If the component detects any of these it'll randomly choose instead.
 
 ***
 
