@@ -4,4 +4,4 @@ The Pawn Converter component allows you to have a building which converts pawns 
 ***
 
 First thing you need is to set the building class using the following line in the buildings Def.
-```<thingClass>O21Toolbox.Converter.Building_Converter</thingClass>```
+`     <thingClass>O21Toolbox.Converter.Building_Converter</thingClass>`
