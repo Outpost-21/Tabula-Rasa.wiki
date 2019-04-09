@@ -4,7 +4,7 @@ Biome Overrides provides modders with a way to force terrain, walls and items to
 
 ***
 
-This is a shortened version of the def used for my Necron biome, to make it more easily readable.
+This is a shortened version of the def used for my Necron biome, to make it more easily readable. It looks for the old, and when found it'll be replaced by the new.
 ```xml
 <O21Toolbox.BiomeOverride.BiomeOverrideDef>
 	<defName>O21_BiomeOverride_GaussFields</defName>
