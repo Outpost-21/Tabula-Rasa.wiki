@@ -3,6 +3,12 @@ _**As I've been writing this up, I've come to realise this is a pretty bad way t
 This hediff code allows a pawn to autoheal passively, you can simply use the premade hediff already in the Toolbox under the defname "O21_AutoHeal". If you want to make your own version for whatever reasons, like slowing the process, you'll actually be best looking at the code in the defs of the framework there since it works just like a normal hediff for the most part. I'll put that code here after the race based details if you don't want to go diving into the defs of the Toolbox.
 
 ***
+If you're going to use the Toolbox hediff, there's also a HediffGiver set up for very quickly and easily adding the hediff to a race, simply add this to the <race> section of your Alien Race def and it'll **always** have the hediff.
+```xml
+	<hediffGiverSets>
+		<li>O21_AutoHeal</li>
+	</hediffGiverSets>
+```
 
 The autoheal hediff is able to be adjusted but currently only on a race by race basis, if the race isn't set up for it the hediff will simply default to the Toolbox version of it. This code is how you can adjust it on your custom race, it has to be inside your RaceDef.
 ```xml
@@ -22,6 +28,8 @@ The autoheal hediff is able to be adjusted but currently only on a race by race 
 	</li>
 </modExtensions>
 ```
+
+***
 
 ```xml
 <?xml version="1.0" encoding="utf-8" ?>
