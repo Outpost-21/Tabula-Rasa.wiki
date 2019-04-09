@@ -9,21 +9,25 @@ Now you should have the building set up, you can set up recipes for using on it!
 
 	<description>Converts a terran of any kind into an immortal necron pariah.</description>
 
-        <!-- Optionally you can set up IDs for recipes if you want them to be in a specific order, 0 is at the top. -->
+        <!-- Optionally you can set up IDs for recipes if you want them to be in 
+        a specific order, 0 is at the top. -->
 	<orderID>1</orderID>
 
-        <!-- This bit is pretty important, you can list what buildings can use this recipe here, and must list at least
-        one for it to be used. The conversionTime is only used if the building has been set NOT to control it. -->
+        <!-- This bit is pretty important, you can list what buildings can use 
+        this recipe here, and must list at least one for it to be used. The 
+        conversionTime is only used if the building has been set NOT to control it. -->
 	<recipeUsers>
 		<li>O21_CanoptekCanneryGreen</li>
 	</recipeUsers>
 	<conversionTime>12000</conversionTime>
 		
-        <!-- Not necessary but this will lock a recipe till you have the research, it'll still be visible and
-        simply state that you do not have the required research. -->
+        <!-- Not necessary but this will lock a recipe till you have the research, 
+        it'll still be visible and simply state that you do not have the required 
+        research. -->
 	<requiredResearch>O21_Nec_Research</requiredResearch>
 
-        <!-- The races defNames this conversion can be performed on, if you don't define any it'll ignore this restriction. -->
+        <!-- The races defNames this conversion can be performed on, if you don't 
+        define any it'll ignore this restriction. -->
 	<inputDefs>
 		<li>Human</li>
 		<li>Alien_Terran</li>
@@ -31,7 +35,8 @@ Now you should have the building set up, you can set up recipes for using on it!
 		<li>Alien_Sororitas</li>
 	</inputDefs>
 
-        <!-- You can set the conversion to be gender specific, ignored if not defined. -->
+        <!-- You can set the conversion to be gender specific, ignored if not 
+        defined. -->
 	<requiredSex>Male</requiredSex>
 
         <!-- You can list any required hediffs here. Again, ignored if not defined. -->
@@ -44,12 +49,15 @@ Now you should have the building set up, you can set up recipes for using on it!
         <!-- And finally whether or not the required hediffs are removed. -->
 	<removeRequiredHediffs>False</removeRequiredHediffs>
 
-        <!-- This needs to be a pawnKindDef, it'll use this to generate information for race specific outputs. -->
+        <!-- This needs to be a pawnKindDef, it'll use this to generate 
+        information for race specific outputs. -->
 	<outputDef>NecronPariah</outputDef>
-        <!-- Here you can force the body type of the pawn. Not doing so for a conversion that doesn't have an 
+        <!-- Here you can force the body type of the pawn. Not doing so 
+        for a conversion that doesn't have an 
         equivalent will select a viable option at random. -->
 	<forcedBody>Male</forcedBody>
-        <!-- Here you can force the head type of the pawn. Not doing so for a conversion that doesn't have an 
+        <!-- Here you can force the head type of the pawn. Not doing so 
+        for a conversion that doesn't have an 
         equivalent will select a viable option at random. -->
 	<forcedHead>Pariah</forcedHead>
         <!-- You can use this to apply a hediff to the converted pawn -->
@@ -57,31 +65,36 @@ Now you should have the building set up, you can set up recipes for using on it!
         <!-- If you need to you can change the output gender of the pawn here. -->
 	<outputSex>Female</outputSex>
 
-        <!-- Use ONE of these two options if you want to use either, forced is a specific hairDef,
-        random will use the viable selections for the PawnKind previously defined and pick a random one. -->
+        <!-- Use ONE of these two options if you want to use either, forced 
+        is a specific hairDef, random will use the viable selections for 
+        the PawnKind previously defined and pick a random one. -->
 	<forcedHair>HairDef</forcedHair>
 	<randomHair>True</randomHair>
 
-        <!-- Use ONE of these two options if you want to use either, forced is a specific colour,
-        random will use the viable selections for the PawnKind previously defined and pick a random one. -->
+        <!-- Use ONE of these two options if you want to use either, forced 
+        is a specific colour, random will use the viable selections for the 
+        PawnKind previously defined and pick a random one. -->
 	<forcedHairColor>False</forcedHairColor>
 	<randomHairColor>True</randomHairColor>
 
-        <!-- If you choose forcedHairColor, you can use these to define it. The True/False options set whether or not 
-        you're changing them, so you can change one without changing the other. -->
+        <!-- If you choose forcedHairColor, you can use these to define it. 
+        The True/False options set whether or not  you're changing them, 
+        so you can change one without changing the other. -->
 	<forcedHairColorOne>False</forcedHairColorOne>
 	<hairColorOne>(0, 0, 0)</hairColorOne>
 	<forcedHairColorTwo>False</forcedHairColorTwo>
 	<hairColorTwo>(0, 0, 0)</hairColorTwo>
 
 
-        <!-- Use ONE of these two options if you want to use either, forced is a specific colour,
-        random will use the viable selections for the PawnKind previously defined and pick a random one. -->
+        <!-- Use ONE of these two options if you want to use either, 
+        forced is a specific colour, random will use the viable 
+        selections for the PawnKind previously defined and pick a random one. -->
 	<forcedSkinColor>False</forcedSkinColor>
 	<randomSkinColor>True</randomSkinColor>
 
-        <!-- If you choose forcedSkinColor, you can use these to define it. Secondary colour is only used 
-        if the race is set up to use it. -->
+        <!-- If you choose forcedSkinColor, you can use these to 
+        define it. Secondary colour is only used if the race is 
+        set up to use it. -->
 	<forcedSkinColorOne>(0, 0, 0)</forcedSkinColorOne>
 	<forcedSkinColorTwo>(0, 0, 0)</forcedSkinColorTwo>
 </O21Toolbox.PawnConverter.PawnConvertingDef>
