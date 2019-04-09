@@ -2,6 +2,9 @@ _**Article is unfinished, I'll come back to add more information when I have the
 
 Biome Overrides provides modders with a way to force terrain, walls and items to be swapped out for something equivalent, no more will your perfect biome be ruined by the natural rock in the terrain existing when it shouldn't!
 
+***
+
+This is a shortened version of the def used for my Necron biome, to make it more easily readable.
 ```xml
 <O21Toolbox.BiomeOverride.BiomeOverrideDef>
 	<defName>O21_BiomeOverride_GaussFields</defName>
@@ -10,8 +13,6 @@ Biome Overrides provides modders with a way to force terrain, walls and items to
         <!-- Which biomes the override applies to. -->
 	<biomeDefs>
 		<li>GaussDesertGreen</li>
-		<li>GaussDesertBlue</li>
-		<li>GaussDesertOrange</li>
 	</biomeDefs>
         
         <!-- Things to override, in this case rock chunks. -->
@@ -20,66 +21,13 @@ Biome Overrides provides modders with a way to force terrain, walls and items to
 			<oldThing>ChunkSandstone</oldThing>
 			<newThing>ChunkBlackstone</newThing>
 		</li>
-		<li>
-			<oldThing>ChunkGranite</oldThing>
-			<newThing>ChunkBlackstone</newThing>
-		</li>
-		<li>
-			<oldThing>ChunkSlate</oldThing>
-			<newThing>ChunkBlackstone</newThing>
-		</li>
-		<li>
-			<oldThing>ChunkLimestone</oldThing>
-			<newThing>ChunkBlackstone</newThing>
-		</li>
-		<li>
-			<oldThing>ChunkMarble</oldThing>
-			<newThing>ChunkBlackstone</newThing>
-		</li>
 	</thingOverrides>
         
-        <!-- Terrain to override, in this case rough stone
-        and various normal ground tiles. -->
+        <!-- Terrain to override, in this case rough stone. -->
 	<terrainOverrides>
 		<li>
 			<oldTerrain>Sandstone_Rough</oldTerrain>
 			<newTerrain>Blackstone_Rough</newTerrain>
-		</li>
-		<li>
-			<oldTerrain>Granite_Rough</oldTerrain>
-			<newTerrain>Blackstone_Rough</newTerrain>
-		</li>
-		<li>
-			<oldTerrain>Slate_Rough</oldTerrain>
-			<newTerrain>Blackstone_Rough</newTerrain>
-		</li>
-		<li>
-			<oldTerrain>Limestone_Rough</oldTerrain>
-			<newTerrain>Blackstone_Rough</newTerrain>
-		</li>
-		<li>
-			<oldTerrain>Marble_Rough</oldTerrain>
-			<newTerrain>Blackstone_Rough</newTerrain>
-		</li>
-		<li>
-			<oldTerrain>Soil</oldTerrain>
-			<newTerrain>NecronBlackSoil</newTerrain>
-		</li>
-		<li>
-			<oldTerrain>SoilRich</oldTerrain>
-			<newTerrain>NecronBlackSoil</newTerrain>
-		</li>
-		<li>
-			<oldTerrain>Gravel</oldTerrain>
-			<newTerrain>NecronBlackGravel</newTerrain>
-		</li>
-		<li>
-			<oldTerrain>Sand</oldTerrain>
-			<newTerrain>NecronBlackSand</newTerrain>
-		</li>
-		<li>
-			<oldTerrain>SoftSand</oldTerrain>
-			<newTerrain>NecronBlackSand</newTerrain>
 		</li>
 	</terrainOverrides>
         
@@ -87,22 +35,6 @@ Biome Overrides provides modders with a way to force terrain, walls and items to
 	<edificeOverrides>
 		<li>
 			<oldEdifice>Sandstone</oldEdifice>
-			<newEdifice>Blackstone</newEdifice>
-		</li>
-		<li>
-			<oldEdifice>Granite</oldEdifice>
-			<newEdifice>Blackstone</newEdifice>
-		</li>
-		<li>
-			<oldEdifice>Slate</oldEdifice>
-			<newEdifice>Blackstone</newEdifice>
-		</li>
-		<li>
-			<oldEdifice>Limestone</oldEdifice>
-			<newEdifice>Blackstone</newEdifice>
-		</li>
-		<li>
-			<oldEdifice>Marble</oldEdifice>
 			<newEdifice>Blackstone</newEdifice>
 		</li>
 	</edificeOverrides>
