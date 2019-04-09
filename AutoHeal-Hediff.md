@@ -1,5 +1,3 @@
-_**As I've been writing this up, I've come to realise this is a pretty bad way to handle some things, I'll be redoing exactly how and where the settings are defined for the healing process so it's not race based, that just happened to be how it'd be useful to me specifically.**_
-
 This hediff code allows a pawn to autoheal passively, you can simply use the premade hediff already in the Toolbox under the defname "O21_AutoHeal". If you want to make your own version for whatever reasons, like slowing the process, you'll actually be best looking at the code in the defs of the framework there since it works just like a normal hediff for the most part. I'll put that code here after the race based details if you don't want to go diving into the defs of the Toolbox.
 
 ***
