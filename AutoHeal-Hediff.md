@@ -1,0 +1,99 @@
+_**As I've been writing this up, I've come to realise this is a pretty bad way to handle some things, I'll be redoing exactly how and where the settings are defined for the healing process so it's not race based, that just happened to be how it'd be useful to me specifically.**_
+
+This hediff code allows a pawn to autoheal passively, you can simply use the premade hediff already in the Toolbox under the defname "O21_AutoHeal". If you want to make your own version for whatever reasons, like slowing the process, you'll actually be best looking at the code in the defs of the framework there since it works just like a normal hediff for the most part. I'll put that code here after the race based details if you don't want to go diving into the defs of the Toolbox.
+
+***
+
+The autoheal hediff is able to be adjusted but currently only on a race by race basis, if the race isn't set up for it the hediff will simply default to the Toolbox version of it. This code is how you can adjust it on your custom race, it has to be inside your RaceDef.
+```xml
+<modExtensions>
+	<li Class="O21Toolbox.AutoHeal.DefModExtension_AutoHealProps">
+                <!-- Ticks between attempting to heal. -->
+		<healTicks>1000</healTicks>
+                <!-- Ticks between attempting to regrow. -->
+		<growthTicks>200</growthTicks>
+                <!-- Text displayed to describe what's happening. 
+                Useful for when the pawn isn't organic. -->
+		<growthText>Reassembly: </growthText>
+                <!-- Hediff for a currently regrowing body part. -->
+		<protoBodyPart>NecronProtoBodypart</protoBodyPart>
+                <!-- Hediff for once a wound has been completely cured. -->
+		<curedBodyPart>NecronCuredBodypart</curedBodyPart>
+	</li>
+</modExtensions>
+```
+
+```xml
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+	<HediffDef>
+		<defName>O21_AutoHeal</defName>
+		<hediffClass>O21Toolbox.AutoHeal.Hediff_AutoHeal</hediffClass>
+		<label>auto heal</label>
+		<defaultLabelColor>(0.6,0.85,0.91)</defaultLabelColor>
+		<isBad>false</isBad>
+		<scenarioCanAdd>false</scenarioCanAdd>
+		<maxSeverity>1.0</maxSeverity>
+		<stages>
+			<li>
+				<capMods />
+			</li>
+		</stages>
+	</HediffDef>
+	
+	<HediffDef>
+		<defName>AutoHeal_ProtoBodypart</defName>
+		<label>regrowing</label>
+		<hediffClass>O21Toolbox.AutoHeal.Hediff_GrowingPart</hediffClass>
+		<defaultLabelColor>(0.59, 0.92, 0.69)</defaultLabelColor>
+		<isBad>false</isBad>
+		<addedPartProps>
+			<partEfficiency>0.1</partEfficiency>
+		</addedPartProps>
+		<initialSeverity>0.0</initialSeverity>
+		<maxSeverity>1.0</maxSeverity>
+		<stages>
+			<li>
+				<minSeverity>0</minSeverity>
+				<painOffset>0.2</painOffset>
+			</li>
+			<li>
+				<minSeverity>0.3</minSeverity>
+				<painOffset>0.15</painOffset>
+			</li>
+			<li>
+				<minSeverity>0.6</minSeverity>
+				<painOffset>0.1</painOffset>
+			</li>
+			<li>
+				<minSeverity>0.9</minSeverity>
+				<painOffset>0.05</painOffset>
+			</li>
+		</stages>
+		<comps>
+			<li Class="HediffCompProperties_Immunizable">
+				<!-- Decides how fast the body part heals/grows -->
+				<!-- 0.07 is roughly a Quadrum (15 days) -->
+				<severityPerDayNotImmune>0.07</severityPerDayNotImmune> 
+			</li>
+		</comps>
+	</HediffDef>
+	
+	<HediffDef>
+		<defName>AutoHeal_CuredBodypart</defName>
+		<label>cured bodypart</label>
+		<hediffClass>O21Toolbox.Utility.RemovableHediff</hediffClass>
+		<defaultLabelColor>(1.0, 1.0, 1.0)</defaultLabelColor>
+		<isBad>false</isBad>
+		<initialSeverity>0.0</initialSeverity>
+		<maxSeverity>1.0</maxSeverity>
+		<stages>
+			<li>
+				<becomeVisible>false</becomeVisible>
+			</li>
+		</stages>
+	</HediffDef>
+	
+</Defs>
+```
