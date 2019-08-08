@@ -49,5 +49,5 @@
 * Limited Arc
 * Multi-Turret
 
-**Weapon Restrict
+**Weapon Restrict**
 * Required Apparel
