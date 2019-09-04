@@ -15,11 +15,21 @@
 
 **[Biome Overrides](https://github.com/neronix17/-O21-Toolbox/wiki/Biome-Overrides)**
 
+**Building Extensions**
+* Organic Building
+* Stage Building
+* Multi-Building
+* Pop-up Building
+
 **Custom Hive**
 
 **Custom PlaceWorker**
 
+**Custom ThingMaker**
+
 **Laser Weapons**
+
+**Modular Weapons**
 
 **Needs**
 * Energy
@@ -30,6 +40,8 @@
 * Solid
 * Liquid
 * Wireless Networks
+
+**Not Quite Humanoid**
 
 **Pawn Conversion**
 * [Building](https://github.com/neronix17/-O21-Toolbox/wiki/Pawn-Converter-Building)
