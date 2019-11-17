@@ -46,7 +46,7 @@
 **Pawn Conversion**
 * [Building](https://github.com/neronix17/-O21-Toolbox/wiki/Pawn-Converter-Building)
 * [Recipes](https://github.com/neronix17/-O21-Toolbox/wiki/Pawn-Converter-Recipes)
-* Hediff
+* [Hediff](https://github.com/neronix17/-O21-Toolbox/wiki/Pawn-Converter-Hediff)
 
 **Research Bench Extensions**
 * Bench Substitute
