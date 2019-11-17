@@ -56,7 +56,7 @@
 
 **Turrets Plus**
 * Bunker
-* Turret Bunker
+* Emplacement
 * Hidden Turret
 * Limited Arc
 * Multi-Turret
