@@ -1,7 +1,7 @@
 **[Alliances](https://github.com/neronix17/-O21-Toolbox/wiki/Alliances)**
 
 **Apparel Extensions**
-* Required Body
+* [Required Body](https://github.com/neronix17/-O21-Toolbox/wiki/Required-Body)
 * Required Apparel
 * Overhead Armour
 
