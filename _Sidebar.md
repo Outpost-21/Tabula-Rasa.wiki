@@ -11,7 +11,7 @@
 
 **Auto Producer**
 * [Building](https://github.com/neronix17/-O21-Toolbox/wiki/Auto-Producer-Building)
-* Recipe
+* [Recipe](https://github.com/neronix17/-O21-Toolbox/wiki/Auto-Producer-Recipe)
 
 **Auto Training**
 
