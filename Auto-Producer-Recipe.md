@@ -24,7 +24,7 @@ First off I'll show a complete def and then break it down into parts to explain 
 		</recipeInfo>
 	</O21Toolbox.AutomatedProducer.RecipeDef_Automated>
 ```
-See, for the most part it's similar to the standard RecipeDef. For a start make sure to do <O21Toolbox.AutomatedProducer.RecipeDef_Automated> tags instead of <RecipeDef>.
+See, for the most part it's similar to the standard RecipeDef. For a start make sure to do `<O21Toolbox.AutomatedProducer.RecipeDef_Automated>` tags instead of `<RecipeDef>`.
 
 ***
 ```xml
