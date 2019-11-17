@@ -34,4 +34,4 @@ See, for the most part it's similar to the standard RecipeDef. For a start make 
                 // <randomCostMin>2500</randomCostMin>
                 // <randomCostMax>3500</randomCostMax>
 ```
-This part handles the cost in ticks for how long it takes to craft, for perspective here, a full in-game day in Rimworld is 60k ticks. randomTickCost being false means it'll look at baseTickCost for a set time cost, which will likely be what you need in most cases and what it defaults to if you happen to leave it out. If you set it to true it will pick a random number between whatever you set for randomCostMin and randomCostMax.
+This part handles the cost in ticks for how long it takes to craft, for perspective here, a full in-game day in Rimworld is 60k ticks. `randomTickCost` being false means it'll look at `baseTickCost` for a set time cost, which will likely be what you need in most cases and what it defaults to if you happen to leave it out. If you set it to true it will pick a random number between whatever you set for `randomCostMin` and `randomCostMax`.
