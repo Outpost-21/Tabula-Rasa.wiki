@@ -41,7 +41,7 @@
 * Liquid
 * Wireless Networks
 
-**Not Quite Humanoid**
+**[Not Quite Humanoid](https://github.com/neronix17/-O21-Toolbox/wiki/Not-Quite-Humanoid)**
 
 **Pawn Conversion**
 * [Building](https://github.com/neronix17/-O21-Toolbox/wiki/Pawn-Converter-Building)
