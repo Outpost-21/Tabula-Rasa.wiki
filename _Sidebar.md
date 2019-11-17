@@ -10,7 +10,7 @@
 **[AutoHeal Hediff](https://github.com/neronix17/-O21-Toolbox/wiki/AutoHeal-Hediff)**
 
 **Auto Producer**
-* Building
+* [Building](https://github.com/neronix17/-O21-Toolbox/wiki/Auto-Producer-Building)
 * Recipe
 
 **Auto Training**
