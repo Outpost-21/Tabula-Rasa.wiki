@@ -26,6 +26,7 @@
 **Custom Hive**
 
 **Custom PlaceWorker**
+* [Place On Thing](https://github.com/neronix17/-O21-Toolbox/wiki/Placeworker-OnThing)
 
 **Needs**
 * Energy
