@@ -27,8 +27,6 @@
 
 **Custom PlaceWorker**
 
-**[Pawn Spawner](https://github.com/neronix17/-O21-Toolbox/wiki/Pawn-Spawner)**
-
 **Needs**
 * Energy
 
@@ -45,6 +43,8 @@
 * [Building](https://github.com/neronix17/-O21-Toolbox/wiki/Pawn-Converter-Building)
 * [Recipes](https://github.com/neronix17/-O21-Toolbox/wiki/Pawn-Converter-Recipes)
 * [Hediff](https://github.com/neronix17/-O21-Toolbox/wiki/Pawn-Converter-Hediff)
+
+**[Pawn Spawner](https://github.com/neronix17/-O21-Toolbox/wiki/Pawn-Spawner)**
 
 **Research Bench Extensions**
 * Bench Substitute
