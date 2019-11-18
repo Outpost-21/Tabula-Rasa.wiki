@@ -29,10 +29,6 @@
 
 **Custom ThingMaker**
 
-**Laser Weapons**
-
-**Modular Weapons**
-
 **Needs**
 * Energy
 
@@ -63,5 +59,7 @@
 * Limited Arc
 * Multi-Turret
 
-**Weapon Restrict**
+**Weapon Extensions**
+* Laser Weapons
+* Modular Weapons
 * [Required Apparel](https://github.com/neronix17/-O21-Toolbox/wiki/Required-Apparel)
