@@ -27,7 +27,7 @@
 
 **Custom PlaceWorker**
 
-**Custom ThingMaker**
+**[Pawn Spawner](https://github.com/neronix17/-O21-Toolbox/wiki/Pawn-Spawner)**
 
 **Needs**
 * Energy
