@@ -2,7 +2,7 @@
 
 **Apparel Extensions**
 * [Required Body](https://github.com/neronix17/-O21-Toolbox/wiki/Required-Body)
-* Required Apparel
+* [Required Apparel](https://github.com/neronix17/-O21-Toolbox/wiki/Required-Apparel)
 * Overhead Armour
 
 **Area Effect**
@@ -64,4 +64,4 @@
 * Multi-Turret
 
 **Weapon Restrict**
-* Required Apparel
+* [Required Apparel](https://github.com/neronix17/-O21-Toolbox/wiki/Required-Apparel)
