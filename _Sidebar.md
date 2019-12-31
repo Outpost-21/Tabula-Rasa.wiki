@@ -6,7 +6,7 @@
 * [Overhead Armour](https://github.com/neronix17/-O21-Toolbox/wiki/Overhead-Armour)
 * [Apparel Hediffs](https://github.com/neronix17/-O21-Toolbox/wiki/Apparel-Hediffs)
 
-**Area Effect**
+**[Area Effect](https://github.com/neronix17/-O21-Toolbox/wiki/Area-Effect)**
 
 **[AutoHeal Hediff](https://github.com/neronix17/-O21-Toolbox/wiki/AutoHeal-Hediff)**
 
