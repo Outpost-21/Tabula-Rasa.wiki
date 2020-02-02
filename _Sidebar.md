@@ -22,6 +22,7 @@
 * Stage Building
 * Multi-Building
 * Pop-up Building
+* [Thing Producer](https://github.com/neronix17/-O21-Toolbox/wiki/Thing-Producer)
 
 **Custom Hive**
 
