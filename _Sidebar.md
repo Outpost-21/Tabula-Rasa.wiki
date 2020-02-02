@@ -47,6 +47,9 @@
 
 **[Pawn Spawner](https://github.com/neronix17/-O21-Toolbox/wiki/Pawn-Spawner)**
 
+**Projectiles**
+* [Hediff Applier](https://github.com/neronix17/-O21-Toolbox/wiki/Hediff-Applier)
+
 **Research Bench Extensions**
 * Bench Substitute
 * Facility Substitute
