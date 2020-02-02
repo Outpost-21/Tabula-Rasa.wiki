@@ -18,11 +18,11 @@
 
 **Building Extensions**
 * [Area Effect](https://github.com/neronix17/-O21-Toolbox/wiki/Area-Effect)
+* [Auto Research](https://github.com/neronix17/-O21-Toolbox/wiki/Auto-Research)
 * Organic Building
 * Stage Building
 * Multi-Building
 * Pop-up Building
-* [Thing Producer](https://github.com/neronix17/-O21-Toolbox/wiki/Thing-Producer)
 
 **Custom Hive**
 
