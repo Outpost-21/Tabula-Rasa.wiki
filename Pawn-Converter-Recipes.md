@@ -97,5 +97,11 @@ Now you should have the building set up, you can set up recipes for using on it!
         set up to use it. -->
 	<forcedSkinColorOne>(0, 0, 0)</forcedSkinColorOne>
 	<forcedSkinColorTwo>(0, 0, 0)</forcedSkinColorTwo>
+
+        <!-- If true, will make the converted pawn part of the player faction. -->
+        <makeFriendly>false</makeFriendly>
+        
+        <!-- Percentage chance that the pawn will have a mental break making them berserk on completion. -->
+        <chanceOfBecomingHostile>0.0</chanceOfBecomingHostile>
 </O21Toolbox.PawnConverter.PawnConvertingDef>
 ```
