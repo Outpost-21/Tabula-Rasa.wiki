@@ -3,13 +3,18 @@ Simple bit of xml for this one, the projectile is capable of applying any given 
 	<thingClass>O21Toolbox.Projectiles.Projectile_HediffApplier</thingClass>
 	<modExtensions>
 		<li Class="O21Toolbox.Projectiles.DefModExt_HediffApplier">
-			<!-- Hediff to apply, what the hediff is and does is entirely down to you. Default is null so make sure you note one.-->
+			<!-- Hediff to apply, what the hediff is and does 
+			is entirely down to you. Default is null so make sure 
+			you note one.-->
 			<hediff>O21_SG_ZatHediff</hediff>
-			<!-- Chance for it to apply, to give some balance if needed. Default is 1.0 (100%) -->
+			<!-- Chance for it to apply, to give some balance if needed. 
+			Default is 1.0 (100%) -->
 			<chanceToApply>1.0</chanceToApply>
-			<!-- The severity set when the hediff is applied, default is 0.0 -->
+			<!-- The severity set when the hediff is applied. 
+			Default is 0.0 -->
 			<initialSeverity>0.95</initialSeverity>
-			<!-- The severity increase per shot if the hediff is already applied -->
+			<!-- The severity increase per shot if the hediff is 
+			already applied -->
 			<severityIncreasePerShot>0.3</severityIncreasePerShot>
 		</li>
 	</modExtensions>
