@@ -10,7 +10,7 @@ In this case I'll use the hediff I made for Illithids to convert other pawns to 
 	<HediffDef ParentName="InfectionBase">
 		<defName>O21_Hediff_IllithidCeremorphosis</defName>
 		<label>illithid ceremorphosis</label>
-    	        <hediffClass>O21Toolbox.PawnConverter.Hediff_Converter</hediffClass>
+    	        <hediffClass>O21Aliens.PawnConverter.Hediff_Converter</hediffClass>
 		<defaultLabelColor>(0.8, 0.8, 0.35)</defaultLabelColor>
 		<makesSickThought>false</makesSickThought>
 		<tendable>false</tendable>
@@ -20,10 +20,10 @@ In this case I'll use the hediff I made for Illithids to convert other pawns to 
 			</li>
 		</comps>
 		<modExtensions>
-			<li Class="O21Toolbox.PawnConverter.DefModExt_Hediff_Converter">
+			<li Class="O21Aliens.PawnConverter.DefModExt_Hediff_Converter">
 				<conversionRecipe>O21_Conversion_Illithid</conversionRecipe>
 			</li>
 		</modExtensions>
 	</HediffDef>
 ```
-The important parts here are the hediffClass which must be O21Toolbox.PawnConverter.Hediff_Converter and the mod extension which must list the recipe def for the conversion. Otherwise you create the hediff like you usually would, in the example it just increases the severity to 1.0 in a tenth of an in-game day (2.4 hrs).
+The important parts here are the hediffClass which must be O21Aliens.PawnConverter.Hediff_Converter and the mod extension which must list the recipe def for the conversion. Otherwise you create the hediff like you usually would, in the example it just increases the severity to 1.0 in a tenth of an in-game day (2.4 hrs).
