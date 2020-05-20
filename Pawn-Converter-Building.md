@@ -7,13 +7,13 @@ The Pawn Converter allows you to have a building which converts pawns race, for 
 
 First thing you need is to set the building class using the following line in the buildings Def.
 ```xml
-	<thingClass>O21Toolbox.PawnConverter.Building_Converter</thingClass>
+	<thingClass>O21Aliens.PawnConverter.Building_Converter</thingClass>
 ```
 
 Then you'll need to add a modExtention to the building, telling it a few details.
 ```xml
 	<modExtensions>
-		<li Class="O21Toolbox.PawnConverter.ConverterProperties">
+		<li Class="O21Aliens.PawnConverter.ConverterProperties">
 			<requiresPower>True</requiresPower>
 			<finishingSound>AstartesOvenDone</finishingSound>
 			<timerBarEnabled>True</timerBarEnabled>
