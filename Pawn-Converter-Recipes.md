@@ -2,7 +2,7 @@
 
 Now you should have the building set up, you can set up recipes for using on it! There's a lot to cover here so I'm just going to do comments in the code snippet to describe them where possible. If there's anything unclear just give me a ping on the Discord and I'll clarify it as much as I can. For the sake of making it easier, I'll use a modified recipe from the Outpost 21 Rimhammer 40k mod.
 ```xml
-<O21Toolbox.PawnConverter.PawnConvertingDef>
+<O21Aliens.PawnConverter.PawnConvertingDef>
 	<defName>O21_Conversion_PariahGreen</defName>
 
         <!-- This label is used to tell the player what the result will be, 
@@ -105,5 +105,5 @@ Now you should have the building set up, you can set up recipes for using on it!
         
         <!-- Percentage chance that the pawn will have a mental break making them berserk on completion. -->
         <chanceOfBecomingHostile>0.0</chanceOfBecomingHostile>
-</O21Toolbox.PawnConverter.PawnConvertingDef>
+</O21Aliens.PawnConverter.PawnConvertingDef>
 ```
