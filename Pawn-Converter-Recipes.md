@@ -1,3 +1,5 @@
+**_This part of the Toolbox has been split off into a separate module that deals exclusively with Humanoid Alien Races dependent functions [here](https://steamcommunity.com/sharedfiles/filedetails/?id=2059800009)._**
+
 Now you should have the building set up, you can set up recipes for using on it! There's a lot to cover here so I'm just going to do comments in the code snippet to describe them where possible. If there's anything unclear just give me a ping on the Discord and I'll clarify it as much as I can. For the sake of making it easier, I'll use a modified recipe from the Outpost 21 Rimhammer 40k mod.
 ```xml
 <O21Toolbox.PawnConverter.PawnConvertingDef>
