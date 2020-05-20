@@ -1,3 +1,5 @@
+**_This part of the Toolbox has been split off into a separate module that deals exclusively with Humanoid Alien Races dependent functions [here](https://steamcommunity.com/sharedfiles/filedetails/?id=2059800009)._**
+
 Relatively simple compared to the other parts of the conversion process, this is just a hediff class which will use the converter recipe to do what a building would usually be used for. 
 
 ***
