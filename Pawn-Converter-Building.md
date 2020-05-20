@@ -1,3 +1,5 @@
+**_This part of the Toolbox has been split off into a separate module that deals exclusively with Humanoid Alien Races dependent functions [here](https://steamcommunity.com/sharedfiles/filedetails/?id=2059800009)._**
+
 ## Intro
 The Pawn Converter allows you to have a building which converts pawns race, for use with Humanoid Alien Races, along with race this building can be set up to change a variety of things about the inserted pawn, as well as restricting which pawns may enter. This is done with a few parameters for the building itself, and the possible conversions are done separately in recipes.
 
