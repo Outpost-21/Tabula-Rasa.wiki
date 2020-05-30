@@ -1,5 +1,7 @@
 Primarily, this is for creating pawns which aren't quite full humanoid races, more like an advanced animal. Examples of when you might want to use this is when you want a pawn with no story, and won't show up in the bar at the top next to other "real" pawns. So maybe a player owned Mechanoid.
 
+This is technically still WIP, but it's not likely that this xml will change, just be aware it's lacking things such as listing all NQHs somewhere like animals and pawns are.
+
 ***
 Setting this up is possibly the simplest piece of the entire Toolbox. All you need to do is set the ParentName attribute of the ThingDef of your thing to O21_NQH_Base. For the example I've pulled out some test code for the Halo mod, like so:
 ```xml
