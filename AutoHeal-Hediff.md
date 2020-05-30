@@ -14,6 +14,10 @@ The autoheal hediff is able to be adjusted but currently only on a race by race 
 	<li Class="O21Toolbox.AutoHeal.DefModExtension_AutoHealProps">
                 <!-- Ticks between attempting to heal. -->
 		<healTicks>1000</healTicks>
+                <!-- List of Hediffs to ignore when healing -->
+                <ignoreWhenHealing>
+                    <li>GutWorms</li>
+                </ignoreWhenHealing -->
                 <!-- Ticks between attempting to regrow. -->
 		<growthTicks>200</growthTicks>
                 <!-- Text displayed to describe what's happening. 
@@ -23,6 +27,19 @@ The autoheal hediff is able to be adjusted but currently only on a race by race 
 		<protoBodyPart>NecronProtoBodypart</protoBodyPart>
                 <!-- Hediff for once a wound has been completely cured. -->
 		<curedBodyPart>NecronCuredBodypart</curedBodyPart>
+                <!-- Whether or not infections (and any explicit hediffs) are removed. -->
+                <removeInfections>true</removeInfections>
+                <!-- Ticks between attempting to cure illnesses -->
+                <cureTicks>1000</cureTicks>
+                <!-- List for whitelisting hediffs that would usually be removed automatically. -->
+                <infectionsAllowed>
+                    <li>GutWorms</li>
+                </infectionsAllowed>
+                <!-- List for explicitly removing hediffs in the cure illnesses tick.
+                Useful for when the hediff isn't necessarily an illness. -->
+                <explicitRemovals>
+                    <li>HeartAttack</li>
+                </explicitRemovals>
 	</li>
 </modExtensions>
 ```
