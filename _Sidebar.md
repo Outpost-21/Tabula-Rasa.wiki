@@ -42,9 +42,9 @@
 **[Not Quite Humanoid](https://github.com/neronix17/-O21-Toolbox/wiki/Not-Quite-Humanoid)**
 
 **Pawn Conversion**
-* [Building](https://github.com/neronix17/-O21-Toolbox/wiki/Pawn-Converter-Building)
-* [Recipes](https://github.com/neronix17/-O21-Toolbox/wiki/Pawn-Converter-Recipes)
-* [Hediff](https://github.com/neronix17/-O21-Toolbox/wiki/Pawn-Converter-Hediff)
+* Building
+* Recipes
+* Hediff
 
 **[Pawn Spawner](https://github.com/neronix17/-O21-Toolbox/wiki/Pawn-Spawner)**
 
