@@ -1,7 +1,7 @@
 Primarily, this is for creating pawns which aren't quite full humanoid races, more like an advanced animal. Examples of when you might want to use this is when you want a pawn with no story, and won't show up in the bar at the top next to other "real" pawns. So maybe a player owned Mechanoid.
 
 ***
-Setting this up is possibly the simplest piece of the entire Toolbox. All you need to do is set the ParentName attribute of the ThingDef of your thing to O21_DroneBase and add a modExtension for controlling their capabilities as well as the skills they have. For the example I've pulled out some test code for the Halo mod, like so:
+Setting this up is pretty simple. All you need to do is set the ParentName attribute of the ThingDef of your thing to O21_DroneBase and add a modExtension for controlling their capabilities as well as the skills they have. For the example I've pulled out some test code for the Halo mod, like so:
 ```xml
 	<ThingDef ParentName="O21_DroneBase">
 		<defName>O21_Forerunner_Monitor</defName>
