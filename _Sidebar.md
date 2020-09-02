@@ -29,6 +29,8 @@
 **Custom PlaceWorker**
 * [Place On Thing](https://github.com/neronix17/-O21-Toolbox/wiki/Placeworker-OnThing)
 
+**[Drones](https://github.com/neronix17/-O21-Toolbox/wiki/Not-Quite-Humanoid)**
+
 **Needs**
 * Energy
 
@@ -38,8 +40,6 @@
 * Solid
 * Liquid
 * Wireless Networks
-
-**[Not Quite Humanoid](https://github.com/neronix17/-O21-Toolbox/wiki/Not-Quite-Humanoid)**
 
 **Pawn Conversion**
 * Building
