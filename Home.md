@@ -2,4 +2,4 @@ Welcome to the Outpost 21 Toolbox wiki! Here you can follow the (hopefully) help
 
 The sidebar on the right will display all features of the Toolbox, any without a page for them yet are either unfinished or due a clean rewrite and wouldn't be worth making documentation for.
 
-Update: 05/09/2020 - Wiki is outdated and quite a lot of stuff needs documentation, I'll be working on that soon to make sure everything is covered that's fully functional.
+**Wiki is currently outdated and quite a lot of stuff needs documentation, I'll be working on that soon to make sure everything is covered that's fully functional.**
