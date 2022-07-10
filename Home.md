@@ -1,5 +1,3 @@
-Welcome to the Outpost 21 Toolbox wiki! Here you can follow the (hopefully) helpful tutorials provided and learn how to use components of this framework, keep in mind this is still a work in progress and more will be added in time, but I'll try my best not to change anything in a way that'd break mods (or if I do need to, I'll do my best to notify via the Discord prior to doing so).
+Welcome to the Tabula Rasa wiki!
 
-The sidebar on the right will display all features of the Toolbox, any without a page for them yet are either unfinished or due a clean rewrite and wouldn't be worth making documentation for.
-
-**Wiki is currently outdated and quite a lot of stuff needs documentation, I'll be working on that soon to make sure everything is covered that's fully functional.**
+**Wiki is currently severely outdated and existing documentation is likely worthless, a full rewrite of both the mod and wiki is currently underway during the transition from the old O21Toolbox.dll to the new TabulaRasa.dll leaving any slow or unused/unfinished/redundant code behind. It is highly recommended you switch to Vanilla Expanded Framework for any function that VEF has to replace anything used from the Toolbox.**
