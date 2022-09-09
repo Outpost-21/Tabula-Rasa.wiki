@@ -3,7 +3,9 @@ This function of Tabula Rasa allows modders to create animals capable of Humanli
 Then all you need is the modExtension 'DefModExt_IntelligentAnimal' so it knows what it can do and how well it can do it, like below:
 ```xml
 			<li Class="TabulaRasa.DefModExt_IntelligentAnimal">
-				<!-- This list is all the work types the animal can do. -->
+				<!-- 
+				    This list is all the work types the animal can do. 
+				-->
 				<enabledWorkTypeDefs>
 					<li>Firefighter</li>
 					<li>BasicWorker</li>
@@ -20,10 +22,16 @@ Then all you need is the modExtension 'DefModExt_IntelligentAnimal' so it knows 
 					<li>Cleaning</li>
 					<li>Research</li>
 				</enabledWorkTypeDefs>
-				<!-- This setting will force the animal to be fully trained immediately, useful for if it's meant to be artificial -->
+				<!-- 
+				    This setting will force the animal to be fully trained immediately, 
+				    useful for if it's meant to be artificial 
+				-->
 				<automaticTraining>true</automaticTraining>
-				<!-- And finally, all skills are set to 0 by default, so you'll have to assign it skill levels to decide how
-				        competent the animal is at the jobs it can do. -->
+				<!-- 
+				    And finally, all skills are set to 0 by default, so you'll have 
+				    to assign it skill levels to decide how competent the animal 
+				    is at the jobs it can do. 
+				-->
 				<skillSettings>
 					<li>
 						<skill>Cooking</skill>
