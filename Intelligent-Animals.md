@@ -1,7 +1,7 @@
 This function of Tabula Rasa allows modders to create animals capable of Humanlike jobs, like mining or construction. It's pretty simple so I'll just get right to it. First off you should set the ThingDef of the animal to use ParentName="IntelligentAnimalBase", this will set it up to have the thingClass value needed, as well as setting the trainability, you can check out the abstract base in Tabula Rasa's files to see specifically what it needs if you'd prefer to make your own base or just do it directly.
 
 Then all you need is the modExtension 'DefModExt_IntelligentAnimal' so it knows what it can do and how well it can do it, like below:
-`
+```xml
 			<li Class="TabulaRasa.DefModExt_IntelligentAnimal">
 				<!-- This list is all the work types the animal can do. -->
 				<enabledWorkTypeDefs>
@@ -55,4 +55,4 @@ Then all you need is the modExtension 'DefModExt_IntelligentAnimal' so it knows 
 					</li>
 				</skillSettings>
 			</li>
-`
+```
