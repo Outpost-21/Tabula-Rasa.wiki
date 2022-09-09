@@ -1,3 +1,3 @@
 Welcome to the Tabula Rasa wiki!
 
-**Wiki is currently severely outdated and existing documentation is likely worthless, a full rewrite of both the mod and wiki is currently underway during the transition from the old O21Toolbox.dll to the new TabulaRasa.dll leaving any slow or unused/unfinished/redundant code behind. It is highly recommended you switch to Vanilla Expanded Framework for any function that VEF has to replace anything used from the Toolbox.**
+**Wiki is currently being built still, many functions of Tabula Rasa are still to be documented, the information available should be accurate and functional though.**
