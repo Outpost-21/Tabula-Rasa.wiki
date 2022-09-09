@@ -1,6 +1,6 @@
 This function of Tabula Rasa allows modders to create animals capable of Humanlike jobs, like mining or construction. It's pretty simple so I'll just get right to it. First off you should set the ThingDef of the animal to use `ParentName="IntelligentAnimalBase"`, this sets up the thingClass to be `TabulaRasa.Pawn_IntelligentAnimal` and sets the trainability to be `Advanced` but is otherwise the same as `ParentName="AnimalThingBase"`
 
-Then all you need is the modExtension 'DefModExt_IntelligentAnimal' so it knows what it can do and how well it can do it, like below:
+Then all you need is the modExtension `DefModExt_IntelligentAnimal` so it knows what it can do and how well it can do it, like below:
 ```xml
 			<li Class="TabulaRasa.DefModExt_IntelligentAnimal">
 				<!-- 
