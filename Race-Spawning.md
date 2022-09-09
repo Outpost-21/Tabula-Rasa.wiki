@@ -4,21 +4,40 @@ Instead of patching in races to the vanilla or other existing factions, I develo
 	<TabulaRasa.RaceSpawningDef>
 		<defName>Outland_RaceSpawning_Eastborn</defName>
 		<!--
-		    A label is necessary for the listing in Tabula Rasa's settings, if you leave this blank then people won't know what race they're adjusting.
+		    A label is necessary for the listing in Tabula Rasa's settings, if 
+		    you leave this blank then people won't know what race they're adjusting.
 		-->
 		<label>Outland: Elves</label>
 		<!--
-		    The races field is a list of races this applies to, if this def is chosen to replace one of the normal pawns for a faction it'll pick one from the list of races entirely at random. I highly recommend using separate defs for each race, this is mainly for races which are counted as a single race but had to be split into multiple subraces for whatever reason.
+		    The races field is a list of races this applies to, if this def is 
+		    chosen to replace one of the normal pawns for a faction it'll pick 
+		    one from the list of races entirely at random. I highly recommend 
+		    using separate defs for each race, this is mainly for races which 
+		    are counted as a single race but had to be split into multiple 
+		    subraces for whatever reason.
 		-->
 		<races>
 			<li>Outland_Elf</li>
 		</races>
 		<!--
-		    The weight field is as it sounds, it's a weight value for how likely this is to be chosen. This is not a set percentage chance. Humans have a weight of 100, so if you add a single race at a weight of 50, then they have a 50 in 150 chance to be selected, if you add another race with a weight of 25, then that new race would be a 25 in 175 chance to be selected. This can be complicated to balance so it's the value that users can adjust freely to better suit their specific lists in the Tabula Rasa settings.
+		    The weight field is as it sounds, it's a weight value for how likely 
+		    this is to be chosen. This is not a set percentage chance. Humans 
+		    have a weight of 100, so if you add a single race at a weight of 50, 
+		    then they have a 50 in 150 chance to be selected, if you add another 
+		    race with a weight of 25, then that new race would be a 25 in 175 
+		    chance to be selected. This can be complicated to balance so it's the 
+		    value that users can adjust freely to better suit their specific lists 
+		    in the Tabula Rasa settings.
 		-->
 		<weight>30</weight>
 		<!--
-		    This pawnKinds list affects which pawnKinds can have their race swapped when they try to spawn, keep in mind that races with restricted apparel and weapons may have issues using this system as it really does just change the race provided to the pawn generator and nothing else. Included below is a list of all Vanilla, Royalty and Ideology pawnKinds (as of 1.3 anyway). You can set this up to cover any pawnKinds you'd prefer of course.
+		    This pawnKinds list affects which pawnKinds can have their race 
+		    swapped when they try to spawn, keep in mind that races with 
+		    restricted apparel and weapons may have issues using this system as 
+		    it really does just change the race provided to the pawn generator 
+		    and nothing else. Included below is a list of all Vanilla, Royalty 
+		    and Ideology pawnKinds (as of 1.3 anyway). You can set this up to 
+		    cover any pawnKinds you'd prefer of course.
 		-->
 		<pawnKinds>
 			<!-- Vanilla -->
