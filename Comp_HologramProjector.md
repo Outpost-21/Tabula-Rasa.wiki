@@ -1,5 +1,5 @@
 The Hologram Projector comp is a simple way to display a variety of customizable holograms from a building. As an example this is from my **Outer Rim - Furniture and Decor** mod.
-`xml
+```xml
 <comps>
     <li Class="TabulaRasa.CompProperties_HologramProjection">
 	<!-- Size of the displayed hologram -->
@@ -23,9 +23,9 @@ The Hologram Projector comp is a simple way to display a variety of customizable
 	<glowColor>(255, 255, 255)</glowColor>
     </li>
 </comps>
-`
+```
 This comp is used in combination with the `TabulaRasa.ITab_Hologram` inspectorTab which controls the customization in-game, without it the hologram will always be the default def and colours. Speaking of the def here's an example from the same mod:
-`xml
+```xml
 <TabulaRasa.HologramDef>
 	<defName>OuterRim_Hologram_Credits</defName>
 	<label>credit sign</label>
@@ -50,4 +50,4 @@ This comp is used in combination with the `TabulaRasa.ITab_Hologram` inspectorTa
 		</li>
 	</hologramLayers>
 </TabulaRasa.HologramDef>
-`
+```
