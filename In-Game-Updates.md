@@ -7,23 +7,19 @@ Some of you may have already seen many of my mods make use of an update listing 
              each mod so it'll only ever have the latest one. Just make sure the defName
              is changed too, no errors come from removing UpdateDefs so don't worry about
              that. I do this by using the date of the update in it. -->
-	<defName>OuterRim_Core_26022023</defName>
+	<defName>OuterRim_Core_26032023</defName>
         <!-- Speaking of the date, this is how it's organised properly, stick to 
              Year/Month/Day if you want to be consistent, differ from that and you're 
              choosing to confuse people intentionally. I don't care if your country uses 
-             a different format, this is how computers read dates easiest. -->
-	<date>2023/02/26</date>
+             a different format, this is how I've set it up. -->
+	<date>2023/03/26</date>
         <!-- Banner image is completely optional, the size I found looked best was 500x40
              for a simple name banner, 500 is the max width but height in theory can be anything. -->
 	<banner>UpdateInfo/O21OuterRim</banner>
         <!-- Content is just the raw text in the update message. As of writing it doesn't 
              support anything fancy, but that may change in future. -->
 	<content>Additions:
-- Belts (Accuracy Stim, Speed Stim, Damage Reduction and [Royalty] Stealth Field Gen.)
-- Vambraces (Flame Projector, Whipcord, Cyroban and [Biotech] Tox Dart)
-- Jetpacks (One in Core, another can be found in Mandalore)
-- More Hypertech Mines (Cryoban &amp; Ion)
-- Grenades matching the mines
+- Blah Blah Blahaj
 
 Left click to go to Workshop page, Right click to dismiss update.</content>
         <!-- This link is what people will be taken to if they left click, currently
