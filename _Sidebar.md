@@ -1,3 +1,5 @@
+[In-Game Updates](https://github.com/neronix17/Tabula-Rasa/wiki/InGameUpdates)
+
 **Buildings**
 
 - [Hologram Projector](https://github.com/neronix17/Tabula-Rasa/wiki/Comp_HologramProjector)
