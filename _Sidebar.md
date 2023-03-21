@@ -1,6 +1,7 @@
-[In-Game Updates](https://github.com/neronix17/Tabula-Rasa/wiki/In-Game-Updates)
+**General**
 
-[Architect Subcategories](https://github.com/neronix17/Tabula-Rasa/wiki/Architect-Subcategories)
+- [In-Game Updates](https://github.com/neronix17/Tabula-Rasa/wiki/In-Game-Updates)
+- [Architect Subcategories](https://github.com/neronix17/Tabula-Rasa/wiki/Architect-Subcategories)
 
 **Buildings**
 
