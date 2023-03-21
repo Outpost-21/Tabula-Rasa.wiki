@@ -1,3 +1,3 @@
-Welcome to the Tabula Rasa wiki!
+Welcome to the Tabula Rasa wiki! There's a lot of useful code in here that is set up so anyone could hook into it with just basic XML knowledge. It's expected and assumed you know how to add comps & modExtensions, and are able to change the thingClass of a def. These are fairly simple things so if you don't already know, go learn using the [RimWorld Modding Tutorial Wiki Page](https://rimworldwiki.com/wiki/Modding_Tutorials), which should not take long.
 
-**Wiki is currently being built still, many functions of Tabula Rasa are still to be documented, the information available should be accurate and functional though.**
+**Not everything possible using Tabula Rasa has been documented, but everything documented should currently work as intended.**
