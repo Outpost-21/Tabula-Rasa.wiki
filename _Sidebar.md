@@ -1,3 +1,34 @@
-**[Intelligent Animals](https://github.com/neronix17/Tabula-Rasa/wiki/Intelligent-Animals)**
+**[Misc Comps](https://github.com/neronix17/Tabula-Rasa/wiki/MiscComps)**
 
-**[Race Spawning](https://github.com/neronix17/Tabula-Rasa/wiki/Race-Spawning)**
+- [Comp_AdvancedHatcher](https://github.com/neronix17/Tabula-Rasa/wiki/Comp_AdvancedHatcher)
+- [Comp_AdvFireOverlay](https://github.com/neronix17/Tabula-Rasa/wiki/Comp_AdvFireOverlay)
+- [Comp_AutoResearch](https://github.com/neronix17/Tabula-Rasa/wiki/Comp_AutoResearch)
+- [Comp_IdeoIconOverlay](https://github.com/neronix17/Tabula-Rasa/wiki/Comp_IdeoIconOverlay)
+- [Comp_Mining](https://github.com/neronix17/Tabula-Rasa/wiki/Comp_Mining)
+- [Comp_Named](https://github.com/neronix17/Tabula-Rasa/wiki/Comp_Named)
+- [Comp_PawnSpawner](https://github.com/neronix17/Tabula-Rasa/wiki/Comp_PawnSpawner)
+- [Comp_RandomSounds](https://github.com/neronix17/Tabula-Rasa/wiki/Comp_RandomSounds)
+- [Comp_Renameable](https://github.com/neronix17/Tabula-Rasa/wiki/Comp_Renameable)
+- [Comp_Shield](https://github.com/neronix17/Tabula-Rasa/wiki/Comp_Shield)
+- [Comp_Teleporter](https://github.com/neronix17/Tabula-Rasa/wiki/Comp_Teleporter)
+- [Comp_VerbSwitch](https://github.com/neronix17/Tabula-Rasa/wiki/Comp_VerbSwitch)
+
+**[Mod Extensions](https://github.com/neronix17/Tabula-Rasa/wiki/ModExtensions)**
+
+- [DefModExt_ApparelAlts](https://github.com/neronix17/Tabula-Rasa/wiki/DefModExt_ApparelAlts)
+- [DefModExt_AutomatedLinkables](https://github.com/neronix17/Tabula-Rasa/wiki/DefModExt_AutomatedLinkables)
+- [DefModExt_CultureExtended](https://github.com/neronix17/Tabula-Rasa/wiki/DefModExt_CultureExtended)
+- [DefModExt_DamageAdv](https://github.com/neronix17/Tabula-Rasa/wiki/DefModExt_DamageAdv)
+- [DefModExt_DiseaseImmunity](https://github.com/neronix17/Tabula-Rasa/wiki/DefModExt_DiseaseImmunity)
+- [DefModExt_EMPShielding](https://github.com/neronix17/Tabula-Rasa/wiki/DefModExt_EMPShielding)
+- [DefModExt_Fireproof](https://github.com/neronix17/Tabula-Rasa/wiki/DefModExt_Fireproof)
+- [DefModExt_GeneEffecter](https://github.com/neronix17/Tabula-Rasa/wiki/DefModExt_GeneEffecter)
+- [DefModExt_GraveAdv](https://github.com/neronix17/Tabula-Rasa/wiki/DefModExt_GraveAdv)
+- [DefModExt_HeadTypeStuff](https://github.com/neronix17/Tabula-Rasa/wiki/DefModExt_HeadTypeStuff)
+- [DefModExt_Nightlight](https://github.com/neronix17/Tabula-Rasa/wiki/DefModExt_Nightlight)
+- [DefModExt_OutputFromEdible](https://github.com/neronix17/Tabula-Rasa/wiki/DefModExt_OutputFromEdible)
+- [DefModExt_PawnKindExtended](https://github.com/neronix17/Tabula-Rasa/wiki/DefModExt_PawnKindExtended)
+- [DefModExt_RecipeExtender](https://github.com/neronix17/Tabula-Rasa/wiki/DefModExt_RecipeExtender)
+- [DefModExt_ResearchBenchSubstitutes](https://github.com/neronix17/Tabula-Rasa/wiki/DefModExt_ResearchBenchSubstitutes)
+- [DefModExt_SelfPoweredDoor](https://github.com/neronix17/Tabula-Rasa/wiki/DefModExt_SelfPoweredDoor)
+- [DefModExt_ThingProducer](https://github.com/neronix17/Tabula-Rasa/wiki/DefModExt_ThingProducer)
