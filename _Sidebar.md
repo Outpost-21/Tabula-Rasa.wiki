@@ -1,5 +1,6 @@
 **General**
 
+- [User features](https://github.com/neronix17/Tabula-Rasa/wiki/User-Features)
 - [In-Game Updates](https://github.com/neronix17/Tabula-Rasa/wiki/In-Game-Updates)
 - [Architect Subcategories](https://github.com/neronix17/Tabula-Rasa/wiki/Architect-Subcategories)
 
