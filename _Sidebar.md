@@ -1,3 +1,17 @@
+**[Buildings](https://github.com/neronix17/Tabula-Rasa/wiki/Buildings)**
+
+- [Hologram Projector](https://github.com/neronix17/Tabula-Rasa/wiki/Comp_HologramProjector)
+- [Advanced Grave](https://github.com/neronix17/Tabula-Rasa/wiki/Building_AdvancedGrave)
+- [Thing Producer](https://github.com/neronix17/Tabula-Rasa/wiki/Building_ThingProducer)
+- [Shield Generator](https://github.com/neronix17/Tabula-Rasa/wiki/Comp_Shield)
+- [Teleport Networks](https://github.com/neronix17/Tabula-Rasa/wiki/Comp_Teleporter)
+
+**[Hediffs](https://github.com/neronix17/Tabula-Rasa/wiki/Hediffs)**
+
+- [Hediff_BasicConversion](https://github.com/neronix17/Tabula-Rasa/wiki/Hediff_BasicConversion)
+- [HediffComp_GeneticConversion](https://github.com/neronix17/Tabula-Rasa/wiki/HediffComp_GeneticConversion)
+- [HediffComp_TooltipDescription](https://github.com/neronix17/Tabula-Rasa/wiki/HediffComp_TooltipDescription)
+
 **[Misc Comps](https://github.com/neronix17/Tabula-Rasa/wiki/MiscComps)**
 
 - [Comp_AdvancedHatcher](https://github.com/neronix17/Tabula-Rasa/wiki/Comp_AdvancedHatcher)
@@ -9,8 +23,6 @@
 - [Comp_PawnSpawner](https://github.com/neronix17/Tabula-Rasa/wiki/Comp_PawnSpawner)
 - [Comp_RandomSounds](https://github.com/neronix17/Tabula-Rasa/wiki/Comp_RandomSounds)
 - [Comp_Renameable](https://github.com/neronix17/Tabula-Rasa/wiki/Comp_Renameable)
-- [Comp_Shield](https://github.com/neronix17/Tabula-Rasa/wiki/Comp_Shield)
-- [Comp_Teleporter](https://github.com/neronix17/Tabula-Rasa/wiki/Comp_Teleporter)
 - [Comp_VerbSwitch](https://github.com/neronix17/Tabula-Rasa/wiki/Comp_VerbSwitch)
 
 **[Mod Extensions](https://github.com/neronix17/Tabula-Rasa/wiki/ModExtensions)**
@@ -32,3 +44,8 @@
 - [DefModExt_ResearchBenchSubstitutes](https://github.com/neronix17/Tabula-Rasa/wiki/DefModExt_ResearchBenchSubstitutes)
 - [DefModExt_SelfPoweredDoor](https://github.com/neronix17/Tabula-Rasa/wiki/DefModExt_SelfPoweredDoor)
 - [DefModExt_ThingProducer](https://github.com/neronix17/Tabula-Rasa/wiki/DefModExt_ThingProducer)
+
+**[PlaceWorkers](https://github.com/neronix17/Tabula-Rasa/wiki/PlaceWorkers)**
+
+- [PlaceWorker_PlaceNearThing](https://github.com/neronix17/Tabula-Rasa/wiki/PlaceWorker_PlaceNearThing)
+- [PlaceWorker_PlaceOnThing](https://github.com/neronix17/Tabula-Rasa/wiki/PlaceWorker_PlaceOnThing)
