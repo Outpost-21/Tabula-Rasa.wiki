@@ -4,11 +4,11 @@
 
 **Buildings**
 
-- [Hologram Projector](https://github.com/neronix17/Tabula-Rasa/wiki/Comp_HologramProjector)
-- [Advanced Grave](https://github.com/neronix17/Tabula-Rasa/wiki/Building_AdvancedGrave)
-- [Thing Producer](https://github.com/neronix17/Tabula-Rasa/wiki/Building_ThingProducer)
-- [Shield Generator](https://github.com/neronix17/Tabula-Rasa/wiki/Comp_Shield)
-- [Teleport Networks](https://github.com/neronix17/Tabula-Rasa/wiki/Comp_Teleporter)
+- [Hologram Projector](https://github.com/neronix17/Tabula-Rasa/wiki/Hologram-Projector)
+- [Advanced Grave](https://github.com/neronix17/Tabula-Rasa/wiki/Advanced-Grave)
+- [Thing Producer](https://github.com/neronix17/Tabula-Rasa/wiki/Thing-Producer)
+- [Shield Generator](https://github.com/neronix17/Tabula-Rasa/wiki/Shield-Generator)
+- [Teleport Networks](https://github.com/neronix17/Tabula-Rasa/wiki/Teleporter-Networks)
 
 **Hediffs**
 
