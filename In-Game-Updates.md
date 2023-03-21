@@ -14,7 +14,7 @@ Some of you may have already seen many of my mods make use of an update listing 
              a different format, this is how I've set it up. -->
 	<date>2023/03/26</date>
         <!-- Banner image is completely optional, the size I found looked best was 500x40
-             for a simple name banner, 500 is the max width but height in theory can be anything. -->
+             for a simple name banner. -->
 	<banner>UpdateInfo/O21OuterRim</banner>
         <!-- Content is just the raw text in the update message. As of writing it doesn't 
              support anything fancy, but that may change in future. -->
@@ -33,3 +33,5 @@ Left click to go to Workshop page, Right click to dismiss update.</content>
 	<important>False</important>
 </TabulaRasa.UpdateDef>
 ```
+
+Limitations: Due to the way the info pops up, scrolling the window isn't possible, if you have a lot of information to display, put it somewhere like the change notes on Steam instead and link to them with a short summary of the update in-game instead. This wasn't intentional but I don't want it fixed as I feel these updates should be kept brief, people don't like reading.
