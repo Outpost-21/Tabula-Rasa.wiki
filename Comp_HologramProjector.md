@@ -29,14 +29,17 @@ This comp is used in combination with the `TabulaRasa.ITab_Hologram` inspectorTa
 <TabulaRasa.HologramDef>
 	<defName>OuterRim_Hologram_Credits</defName>
 	<label>credit sign</label>
-	<!-- Tags must match what is in the comp above if you want this to be able to display on that projector. -->
+	<!-- Tags must match what is in the comp above if you want this to be able to 
+             display on that projector. -->
 	<hologramTags>
 		<li>OuterRimHoloSmall</li>
 	</hologramTags>
-	<!-- First item in hologramLayers dictates the current glower colour for the projector. -->
+	<!-- First item in hologramLayers dictates the current glower colour 
+             for the projector. -->
 	<hologramLayers>
 		<li>
-	                <!-- Path is obvious, default colour is just what it'll be if the player does not change it, which they can do per-layer. -->
+	                <!-- Path is obvious, default colour is just what it'll be if the player does 
+                             not change it, which they can do per-layer. -->
 			<texPath>OuterRim/Building/Projectors/Small/Holo_Credits0</texPath>
 			<defaultColor>(217, 177, 76)</defaultColor>
 		</li>
