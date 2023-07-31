@@ -37,4 +37,4 @@ Some of you may have already seen many of my mods make use of an update listing 
 </TabulaRasa.UpdateDef>
 ```
 
-Don't worry about how much is in an update, if it overflows the box provided, it'll add a scrollbar.
+Don't worry about how much is in an update, if it overflows the box provided, it'll add a scrollbar. You don't need to have Tabula Rasa set as a hard dependency either, you can make it entirely optional by just using a LoadFolders.xml file (see the RimWorld wiki) and having a folder loaded with the def specifically if Tabula Rasa is found.
