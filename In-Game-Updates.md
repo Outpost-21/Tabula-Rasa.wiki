@@ -1,4 +1,5 @@
-Some of you may have already seen many of my mods make use of an update listing on the in-game main menu screen, off to the left in an unintrusive popup. If you also want to have your mods display update info in-game, and even highlight important info with the "emergency orange" look to it, you can also use it! It's all just a very simple def. I'll show an edited one from **Outer Rim - Core** as an example.
+![](https://i.imgur.com/ALwRPDd.png)
+Some of you may have already seen many of my mods make use of the update listing on the in-game main menu screen like above, off to the left in an unintrusive popup. If you also want to have your mods display update info in-game, and even highlight important info with the "emergency orange" look to it, you can also use it! It's all just a very simple def. I'll show an edited one from **Outer Rim - Core** as an example.
 ```xml
 <TabulaRasa.UpdateDef>
         <!-- The defName, like with any other def in the game, must be unique.
