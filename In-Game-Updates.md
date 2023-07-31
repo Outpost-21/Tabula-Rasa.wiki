@@ -1,16 +1,13 @@
 Some of you may have already seen many of my mods make use of an update listing on the in-game main menu screen, off to the left in an unintrusive popup. If you also want to have your mods display update info in-game, and even highlight important info with the "emergency orange" look to it, you can also use it! It's all just a very simple def. I'll show an edited one from **Outer Rim - Core** as an example.
 ```xml
 <TabulaRasa.UpdateDef>
-        <!-- The defName is what is used to mark an update as read when right clicked, 
-             and ideally you don't want every possible previous update to show up in 
-             the list, so what I've been doing is just changing the one UpdateDef in 
-             each mod so it'll only ever have the latest one. Just make sure the defName
-             is changed too, no errors come from removing UpdateDefs so don't worry about
-             that. I do this by using the date of the update in it behind the mod name, 
-             should be pretty much impossible to overlap this way. -->
+        <!-- The defName, like with any other def in the game, must be unique.
+             Personally I like to just use the mod name and the date as the chances 
+             of something else conflicting with that are basically nil.  -->
 	<defName>OuterRim_Core_26032023</defName>
-        <!-- Speaking of the date, this is how it's organised properly, stick to 
-             Year/Month/Day if you want to be consistent for everyone. -->
+        <!-- Speaking of the date, this is how it's ordered in the UI, so stick to 
+             Year/Month/Day if you want to be consistent for everyone. This isn't
+             even the format my country uses so I'm not just arbitrarily forcing 'mine'. -->
 	<date>2023/03/26</date>
         <!-- Banner image is completely optional, the size I found looked best was 500x40
              for a simple name banner. -->
