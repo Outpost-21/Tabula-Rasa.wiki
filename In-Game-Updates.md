@@ -5,9 +5,9 @@ Some of you may have already seen many of my mods make use of the update listing
              Personally I like to just use the mod name and the date as the chances 
              of something else conflicting with that are basically nil.  -->
 	<defName>OuterRim_Core_26032023</defName>
-        <!-- Speaking of the date, this is how it's ordered in the UI, so stick to 
-             Year/Month/Day if you want to be consistent for everyone. This isn't
-             even the format my country uses so I'm not just arbitrarily forcing 'mine'. -->
+        <!-- Speaking of the date, this is how it's ordered in the UI, and how it knows to hide old updates (3 months+), 
+             so stick to Year/Month/Day if you want to be consistent for everyone. 
+             This isn't even the format my country uses so I'm not just arbitrarily forcing 'mine'. -->
 	<date>2023/03/26</date>
         <!-- Banner image is completely optional, the size I found looked best was 500x40
              for a simple name banner. -->
